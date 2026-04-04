@@ -1,0 +1,17 @@
+{
+  "name": "self-improving-ai-builder",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "test": "npm run test --workspace server",
+    "check": "npm run test && npm run build"
+  }
+}
+
