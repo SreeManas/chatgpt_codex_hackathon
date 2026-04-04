@@ -1,5 +1,11 @@
 # Self-Improving AI Builder
 
+## Demo video
+
+[Screen recording — Google Drive](https://drive.google.com/file/d/1o3SPvoiPuUNq1N8s8lX2-RYhQGV9bZup/view?usp=sharing) (`.mov` walkthrough of the app)
+
+---
+
 A **demo-ready, multi-agent “autonomous builder”** for the [chatgpt_codex_hackathon](https://github.com/SreeManas/chatgpt_codex_hackathon) project. It shows how an AI system could **plan → build → test → debug → improve → evaluate** software in a loop, with a React dashboard for prompts, timelines, generated files, scoring, and a **live HTML preview** of the synthesized UI.
 
 The backend can call **OpenAI** for real agent responses, or run entirely **offline** with a deterministic simulated pipeline when no API key is configured.
@@ -8,6 +14,7 @@ The backend can call **OpenAI** for real agent responses, or run entirely **offl
 
 ## Table of contents
 
+- [Demo video](#demo-video)
 - [Features](#features)
 - [Architecture](#architecture)
 - [Agent pipeline](#agent-pipeline)
